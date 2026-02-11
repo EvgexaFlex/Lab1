@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margin_standard">24dp</dimen>
+    <dimen name="icon_size">32dp</dimen>
+    <dimen name="logo_size">150dp</dimen>
+
+    <dimen name="text_size_name">48sp</dimen>
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_contact">20sp</dimen>
+</resources>

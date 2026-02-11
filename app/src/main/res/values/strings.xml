@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">Lab1</string>
+    <string name="app_name">Business Card</string>
+    <string name="full_name">Balobanov Evgenij</string>
+    <string name="group_number">B23-191-3</string>
+    <string name="phone_number" translatable="false">+7 (951) 190-58-56</string>
+    <string name="email_address" translatable="false">aasyszk@gmail.com</string>
+    <string name="telegram_handle" translatable="false">\@EvgexaFlex</string>
+    <string name="desc_logo" translatable="false">App Logo</string>
+    <string name="desc_phone" translatable="false">Phone icon</string>
+    <string name="desc_email" translatable="false">Email icon</string>
+    <string name="desc_tg" translatable="false">Telegram icon</string>
 </resources>
